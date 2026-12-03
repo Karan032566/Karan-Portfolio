@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>My projects - Karanpreet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Karanpreet Singh</h1>
+    <h2>My projects and skills</h2>
+    <hr>
+
+    <a href="Index.html">Home</a>
+    <a href="project.html">Projects</a>
+    <hr>
+
+    <h2>My Skills</h2>
+
+    <table border="1">
+        <tr>
+            <th>Skill</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>Customer Service</td>
+            <td>Commmunication and helping customers</td>
+        </tr>
+
+        <tr>
+            <td>Cataloguing</td>
+            <td>MARC and RDA basics</td>
+        </tr>
+
+        <tr>
+            <td>Technology</td>
+            <td>Microsoft Office and HTML</td>
+        </tr>
+
+        <tr>
+            <td>Library services</td>
+            <td>Helping Patrons and shelving books</td>
+        </tr>
+
+
+    </table>
+    <hr>
+
+    <h2>Fill out the form below to contact me.</h2>
+    <form>
+        <label for="fname">First Name</label>
+        <br>
+        <input type="text" id="fname" name="fname">
+        <br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="text" id="email" name="email">
+        <br>
+        <label for="subject">subject</label>
+        <br>
+
+        <select id="subject" name="subject">
+            <option>General Inquiry</option>
+            <option>Project Discussion</option>
+            <option>Education</option>
+
+
+        </select>
+        <br><br>
+        
+        <textarea id="message" name="message" rows="5" cols="30"></textarea>
+        <br><br>
+        <button onclick="sendMessage">
+        <p id="formresult"></p>
+    </form>
+    <scrip src= script.js></scrip>
+    
+</body>
+</html>
